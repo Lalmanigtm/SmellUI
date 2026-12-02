@@ -1,0 +1,39 @@
+{
+  "name": "library",
+  "version": "1.0.0",
+  "description": "",
+  "keywords": [
+    "library"
+  ],
+  "license": "ISC",
+  "author": "Gautam S",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup"
+  },
+  "peerDependencies": {
+    "react": ">=18"
+  },
+  "devDependencies": {
+    "@rollup/wasm-node": "^4.69.3",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "react": "^18.3.1",
+    "tsup": "^9.0.0",
+    "typescript": "^7.0.2"
+  },
+  "overrides": {
+    "rollup": "npm:@rollup/wasm-node"
+  }
+}
